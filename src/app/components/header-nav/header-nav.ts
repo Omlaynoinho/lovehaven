@@ -87,20 +87,6 @@ import { ActiveTab } from '../../models/character.model';
 
           <button
             type="button"
-            (click)="selectTab('commission')"
-            class="px-3.5 py-1.5 rounded-full text-xs lg:text-sm font-medium transition-all flex items-center gap-1.5 cursor-pointer shrink-0"
-            [class.bg-[#C98F9E]]="activeTab() === 'commission'"
-            [class.text-white]="activeTab() === 'commission'"
-            [class.shadow-xs]="activeTab() === 'commission'"
-            [class.hover:bg-[#FBECEF]]="activeTab() !== 'commission'"
-            [class.text-[#78666A]]="activeTab() !== 'commission'"
-          >
-            <mat-icon class="text-xs" [class.text-white]="activeTab() === 'commission'" [class.text-[#A65B6D]]="activeTab() !== 'commission'">palette</mat-icon>
-            <span>Commission</span>
-          </button>
-
-          <button
-            type="button"
             (click)="selectTab('about')"
             class="px-3.5 py-1.5 rounded-full text-xs lg:text-sm font-medium transition-all flex items-center gap-1.5 cursor-pointer shrink-0"
             [class.bg-[#C98F9E]]="activeTab() === 'about'"
@@ -194,19 +180,6 @@ import { ActiveTab } from '../../models/character.model';
 
         <button
           type="button"
-          (click)="selectTab('commission')"
-          class="px-3 py-1 rounded-full text-xs font-medium transition-all flex items-center gap-1 shrink-0"
-          [class.bg-[#C98F9E]]="activeTab() === 'commission'"
-          [class.text-white]="activeTab() === 'commission'"
-          [class.text-[#78666A]]="activeTab() !== 'commission'"
-          [class.bg-[#FAF0E6]]="activeTab() !== 'commission'"
-        >
-          <mat-icon class="text-xs">palette</mat-icon>
-          <span>Commission</span>
-        </button>
-
-        <button
-          type="button"
           (click)="selectTab('about')"
           class="px-3 py-1 rounded-full text-xs font-medium transition-all flex items-center gap-1 shrink-0"
           [class.bg-[#C98F9E]]="activeTab() === 'about'"
@@ -259,19 +232,6 @@ import { ActiveTab } from '../../models/character.model';
           >
             <mat-icon class="text-sm">local_offer</mat-icon>
             <span>Tìm theo Tag</span>
-          </button>
-
-          <button
-            type="button"
-            (click)="selectTab('commission')"
-            class="flex items-center gap-2.5 py-2.5 px-3 rounded-xl text-sm font-medium transition-colors text-left"
-            [class.bg-[#C98F9E]]="activeTab() === 'commission'"
-            [class.text-white]="activeTab() === 'commission'"
-            [class.text-[#5B464B]]="activeTab() !== 'commission'"
-            [class.hover:bg-[#FBECEF]]="activeTab() !== 'commission'"
-          >
-            <mat-icon class="text-sm">palette</mat-icon>
-            <span>Commission & TOS</span>
           </button>
 
           <button

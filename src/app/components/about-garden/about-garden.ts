@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject, output } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { MatIconModule } from '@angular/material/icon';
 import { Sound } from '../../services/sound';
@@ -18,13 +18,13 @@ import { Sound } from '../../services/sound';
         <!-- 1. Header with Coquette Bow & Angels Accent -->
         <div class="max-w-2xl mx-auto text-center relative z-10">
           <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FAF0E6] text-[#A65B6D] text-xs font-serif font-medium mb-3 shadow-2xs border border-[#ECD9DE]">
-            <span>꒰ა ♡ ໒꒱</span>
-            <span class="tracking-wide">ABOUT AUTHOR</span>
-            <span>꒰ა ♡ ໒꒱</span>
+            <span>𐙚</span>
+            <span class="tracking-wide">𝐀𝐁𝐎𝐔𝐓 𝐌𝐄</span>
+            <span>𐙚</span>
           </div>
 
           <h2 class="font-serif-vintage text-3xl sm:text-4xl lg:text-5xl font-bold text-[#5B464B] tracking-tight">
-            Ôm Lấy Nỗi Nhớ Của Yue Yue
+            Ôm Lấy Nỗi Nhớ
           </h2>
 
           <p class="font-script-romantic text-xl sm:text-2xl text-[#8E7479] mt-2">
@@ -49,7 +49,7 @@ import { Sound } from '../../services/sound';
               <span class="text-base text-[#C98F9E] shrink-0">୨୧</span>
               <div>
                 <div class="text-[11px] text-[#9E8288] uppercase tracking-wider">Tên gọi</div>
-                <div class="text-xs sm:text-sm font-bold text-[#5B464B]">Ôm Lấy Nỗi Nhớ Của Yue Yue</div>
+                <div class="text-xs sm:text-sm font-bold text-[#5B464B]">Ôm Lấy Nỗi Nhớ</div>
               </div>
             </div>
 
@@ -85,10 +85,7 @@ import { Sound } from '../../services/sound';
               <span class="text-base text-[#C98F9E] shrink-0">୨୧</span>
               <div>
                 <div class="text-[11px] text-[#9E8288] uppercase tracking-wider">Cung hoàng đạo</div>
-                <div class="text-xs sm:text-sm font-bold text-[#5B464B] flex items-center gap-1.5">
-                  <span>Thiên Bình</span>
-                  <span class="text-[#A65B6D] text-xs font-normal">♎ (Libra)</span>
-                </div>
+                <div class="text-xs sm:text-sm font-bold text-[#5B464B]">Thiên Bình</div>
               </div>
             </div>
 
@@ -112,8 +109,8 @@ import { Sound } from '../../services/sound';
             </p>
           </div>
 
-          <!-- Preferences 3 cards (Sở thích, Yêu thích, Không thích) -->
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 font-serif text-center">
+          <!-- Preferences 2 cards (Sở thích, Yêu thích) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 font-serif text-center">
             
             <!-- Sở thích -->
             <div class="p-5 rounded-2xl bg-[#FFF9FA] border border-[#F0BAC8]/70 hover:border-[#C98F9E] transition-colors shadow-2xs">
@@ -129,13 +126,6 @@ import { Sound } from '../../services/sound';
               <div class="text-sm font-bold text-[#5B464B]">Yêu quý các nàng</div>
             </div>
 
-            <!-- Không thích -->
-            <div class="p-5 rounded-2xl bg-[#FFF9FA] border border-[#F0BAC8]/70 hover:border-[#C98F9E] transition-colors shadow-2xs">
-              <div class="text-lg text-[#8E7479] mb-1">♡</div>
-              <div class="text-xs uppercase tracking-wider text-[#9E8288] font-bold mb-1">Không thích</div>
-              <div class="text-sm font-bold text-[#5B464B]">Không được feedback</div>
-            </div>
-
           </div>
         </div>
 
@@ -144,9 +134,8 @@ import { Sound } from '../../services/sound';
           <div class="text-center">
             <span class="text-sm text-[#C98F9E]">୨୧</span>
             <h3 class="inline font-serif-vintage text-lg sm:text-xl font-bold text-[#5B464B] tracking-wider uppercase mx-2">
-              MY CONTACT
+              𝐌𝐘 𝐂𝐎𝐍𝐓𝐀𝐂𝐓
             </h3>
-            <span class="text-sm text-[#C98F9E]">୨୧</span>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -180,7 +169,7 @@ import { Sound } from '../../services/sound';
                   fb.com/qingyue224
                 </p>
                 <p class="text-xs text-[#78666A] mt-2.5 leading-relaxed font-serif">
-                  Nhắn tin trao đổi kịch bản, cốt truyện và đặt commission trực tiếp.
+                  Nhắn tin trao đổi kịch bản, cốt truyện và giao lưu trực tiếp.
                 </p>
               </div>
 
@@ -190,9 +179,9 @@ import { Sound } from '../../services/sound';
               </div>
             </a>
 
-            <!-- 2. Discord Link (Updated) -->
+            <!-- 2. Discord riêng của Yue -->
             <a
-              href="https://discord.gg/FCwQ56R6y"
+              href="https://discord.gg/e5m9X2NSb"
               target="_blank"
               rel="noopener noreferrer"
               (click)="onLinkClick()"
@@ -213,13 +202,13 @@ import { Sound } from '../../services/sound';
 
                 <div class="flex items-center gap-1.5 text-sm font-bold text-[#5B464B] group-hover:text-[#5865F2] transition-colors">
                   <span class="text-[#C98F9E]">𐙚</span>
-                  <span>Discord</span>
+                  <span>Discord riêng của Yue</span>
                 </div>
                 <p class="text-xs font-mono text-[#8E7479] mt-0.5 truncate">
-                  discord.gg/FCwQ56R6y
+                  discord.gg/e5m9X2NSb
                 </p>
                 <p class="text-xs text-[#78666A] mt-2.5 leading-relaxed font-serif">
-                  Máy chủ cộng đồng: giao lưu, thảo luận và nhận thông báo bot mới nhất.
+                  Discord riêng của Yue để giao lưu, chia sẻ và trò chuyện trực tiếp.
                 </p>
               </div>
 
@@ -238,7 +227,7 @@ import { Sound } from '../../services/sound';
             ₊˚⊹♡ Cảm ơn vì đã ghé thăm góc nhỏ của Yue! ♡
           </p>
           <p class="text-xs text-[#A69094] font-serif mt-2">
-            LOVE HAVE • Ôm Lấy Nỗi Nhớ Của Yue Yue
+            LOVE HAVE • Ôm Lấy Nỗi Nhớ
           </p>
         </div>
 
@@ -248,7 +237,6 @@ import { Sound } from '../../services/sound';
 })
 export class AboutGarden {
   readonly sound = inject(Sound);
-  readonly goToCommission = output<void>();
 
   onLinkClick(): void {
     this.sound.playClick();

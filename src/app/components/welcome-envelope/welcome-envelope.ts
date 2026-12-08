@@ -45,9 +45,6 @@ import { Sound } from '../../services/sound';
             <p>
               💌 <strong>Hộp thư gửi gắm:</strong> Để lại những tâm tình, lời nhắn gửi hay tặng những đóa hoa thầm kín.
             </p>
-            <p>
-              🎨 <strong>Commission & TOS:</strong> Đặt sáng tác prompt nhân vật độc quyền theo ý tưởng của riêng bạn.
-            </p>
           </div>
 
           <button

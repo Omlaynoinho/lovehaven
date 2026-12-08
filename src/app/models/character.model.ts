@@ -1,4 +1,4 @@
-export type ActiveTab = 'home' | 'characters' | 'tags' | 'commission' | 'about';
+export type ActiveTab = 'home' | 'characters' | 'tags' | 'about';
 
 export interface Character {
   id: string;

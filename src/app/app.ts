@@ -6,7 +6,6 @@ import { GardenBackground } from './components/garden-background/garden-backgrou
 import { WelcomeEnvelope } from './components/welcome-envelope/welcome-envelope';
 import { CharacterCard } from './components/character-card/character-card';
 import { CharacterDetailModal } from './components/character-detail-modal/character-detail-modal';
-import { CommissionServiceComponent } from './components/commission-service/commission-service';
 import { AboutGarden } from './components/about-garden/about-garden';
 import { EntranceScreen } from './components/entrance-screen/entrance-screen';
 import { MusicPlayer } from './components/music-player/music-player';
@@ -27,7 +26,6 @@ import { ActiveTab, PublicCharacter } from './models/character.model';
     WelcomeEnvelope,
     CharacterCard,
     CharacterDetailModal,
-    CommissionServiceComponent,
     AboutGarden,
     MusicPlayer,
   ],

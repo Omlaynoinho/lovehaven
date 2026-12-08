@@ -88,11 +88,6 @@
               <span class="font-semibold text-[#5B464B]">(Yue Yue)</span>
               <span>•</span>
               <span>Người sáng tạo nhân vật & Sáng lập LOVE HAVE</span>
-              <span>•</span>
-              <span class="text-[#059669] font-medium inline-flex items-center gap-1">
-                <span class="w-2 h-2 rounded-full bg-[#10B981] inline-block animate-pulse"></span>
-                Đang mở Commission
-              </span>
             </div>
 
             <!-- Facebook Bio (Tiểu sử trang cá nhân) -->
@@ -117,16 +112,6 @@
                 </svg>
                 <span>Nhắn tin Facebook</span>
               </a>
-
-              <!-- Order Commission (Secondary) -->
-              <button
-                type="button"
-                (click)="setTab('commission')"
-                class="px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl bg-[#FAF0E6] hover:bg-[#FBE4E9] text-[#7A3E4D] border border-[#ECD1D8] text-xs sm:text-sm font-semibold flex items-center gap-1.5 shadow-xs transition-colors cursor-pointer"
-              >
-                <mat-icon class="text-sm text-[#C98F9E]">palette</mat-icon>
-                <span>Đặt Commission</span>
-              </button>
 
               <!-- Join Discord -->
               <a
@@ -186,15 +171,6 @@
 
             <button
               type="button"
-              (click)="setTab('commission')"
-              class="px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-[#78666A] hover:bg-[#FBECEF] hover:text-[#5B464B] transition-colors flex items-center gap-1.5 cursor-pointer shrink-0"
-            >
-              <mat-icon class="text-xs text-[#A65B6D]">palette</mat-icon>
-              <span>Commission & TOS</span>
-            </button>
-
-            <button
-              type="button"
               (click)="setTab('about')"
               class="px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-[#78666A] hover:bg-[#FBECEF] hover:text-[#5B464B] transition-colors flex items-center gap-1.5 cursor-pointer shrink-0"
             >
@@ -206,11 +182,11 @@
 
         </section>
 
-        <!-- TWO-COLUMN FACEBOOK PROFILE FEED LAYOUT -->
+        <!-- TWO-COLUMN FACEBOOK PROFILE INTRO & PORTALS LAYOUT -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           
-          <!-- LEFT SIDEBAR: Giới thiệu & Ảnh đáng chú ý (5 cols on lg) -->
-          <div class="lg:col-span-5 space-y-6">
+          <!-- LEFT: Giới thiệu (7 cols on lg) -->
+          <div class="lg:col-span-7 space-y-6">
             
             <!-- Widget 1: Giới thiệu (Intro Box) -->
             <div class="p-6 rounded-3xl bg-[#FFFDFB]/95 border border-[#F0BAC8]/75 vintage-shadow space-y-4">
@@ -236,13 +212,6 @@
                   <mat-icon class="text-[#8FA88B] text-lg shrink-0 mt-0.5">auto_stories</mat-icon>
                   <div>
                     Chuyên sáng tác: <span class="font-semibold text-[#5B464B]">Cổ Trang, Cung Đấu, Quyền Mưu, Giới Thượng Lưu, Slow Burn</span>
-                  </div>
-                </div>
-
-                <div class="flex items-start gap-3">
-                  <mat-icon class="text-[#9A84B8] text-lg shrink-0 mt-0.5">brush</mat-icon>
-                  <div>
-                    Dịch vụ: <span class="font-semibold text-[#5B464B]">Commission "Ôm Lấy Nỗi Nhớ Của Yue Yue" (60k - 200k+)</span>
                   </div>
                 </div>
 
@@ -279,128 +248,56 @@
               </div>
             </div>
 
+          </div>
 
-            <!-- Widget 3: Lối tắt 4 khu vực (Portals) -->
+          <!-- RIGHT: Lối tắt khu vực (5 cols on lg) -->
+          <div class="lg:col-span-5 space-y-6">
+
+            <!-- Widget: Lối tắt 3 khu vực (Portals) -->
             <div class="p-6 rounded-3xl bg-[#FFFDFB]/95 border border-[#F0BAC8]/75 vintage-shadow space-y-3">
               <h3 class="font-serif-vintage text-base font-bold text-[#5B464B] flex items-center gap-2 mb-3">
                 <mat-icon class="text-[#A65B6D] text-sm">explore</mat-icon>
                 <span>Lối tắt khu vườn</span>
               </h3>
 
-              <div class="grid grid-cols-2 gap-2.5">
+              <div class="grid grid-cols-1 gap-2.5">
                 <button
                   type="button"
                   (click)="setTab('characters')"
-                  class="p-3 rounded-2xl bg-[#FFF9FA] hover:bg-[#FBE4E9] border border-[#F3D7DF] text-left transition-colors cursor-pointer group"
+                  class="p-3.5 rounded-2xl bg-[#FFF9FA] hover:bg-[#FBE4E9] border border-[#F3D7DF] text-left transition-colors cursor-pointer group flex items-center gap-3"
                 >
-                  <mat-icon class="text-[#8FA88B] text-base mb-1 group-hover:scale-110 transition-transform">eco</mat-icon>
-                  <div class="text-xs font-bold text-[#5B464B]">Vườn nhân vật</div>
-                  <div class="text-[10px] text-[#8E7479]">{{ charService.characters().length }} nhân vật</div>
+                  <mat-icon class="text-[#8FA88B] text-lg group-hover:scale-110 transition-transform shrink-0">eco</mat-icon>
+                  <div>
+                    <div class="text-xs font-bold text-[#5B464B]">Vườn nhân vật</div>
+                    <div class="text-[10px] text-[#8E7479]">{{ charService.characters().length }} nhân vật</div>
+                  </div>
                 </button>
 
                 <button
                   type="button"
                   (click)="setTab('tags')"
-                  class="p-3 rounded-2xl bg-[#FFF9FA] hover:bg-[#FBE4E9] border border-[#F3D7DF] text-left transition-colors cursor-pointer group"
+                  class="p-3.5 rounded-2xl bg-[#FFF9FA] hover:bg-[#FBE4E9] border border-[#F3D7DF] text-left transition-colors cursor-pointer group flex items-center gap-3"
                 >
-                  <mat-icon class="text-[#9A84B8] text-base mb-1 group-hover:scale-110 transition-transform">local_offer</mat-icon>
-                  <div class="text-xs font-bold text-[#5B464B]">Tra cứu Tag</div>
-                  <div class="text-[10px] text-[#8E7479]">{{ charService.availableTags().length }} thể loại</div>
-                </button>
-
-                <button
-                  type="button"
-                  (click)="setTab('commission')"
-                  class="p-3 rounded-2xl bg-[#FFF9FA] hover:bg-[#FBE4E9] border border-[#F3D7DF] text-left transition-colors cursor-pointer group"
-                >
-                  <mat-icon class="text-[#C98F9E] text-base mb-1 group-hover:scale-110 transition-transform">palette</mat-icon>
-                  <div class="text-xs font-bold text-[#5B464B]">Commission</div>
-                  <div class="text-[10px] text-[#8E7479]">5 gói giá & TOS</div>
+                  <mat-icon class="text-[#9A84B8] text-lg group-hover:scale-110 transition-transform shrink-0">local_offer</mat-icon>
+                  <div>
+                    <div class="text-xs font-bold text-[#5B464B]">Tra cứu Tag</div>
+                    <div class="text-[10px] text-[#8E7479]">{{ charService.availableTags().length }} thể loại</div>
+                  </div>
                 </button>
 
                 <button
                   type="button"
                   (click)="setTab('about')"
-                  class="p-3 rounded-2xl bg-[#FFF9FA] hover:bg-[#FBE4E9] border border-[#F3D7DF] text-left transition-colors cursor-pointer group"
+                  class="p-3.5 rounded-2xl bg-[#FFF9FA] hover:bg-[#FBE4E9] border border-[#F3D7DF] text-left transition-colors cursor-pointer group flex items-center gap-3"
                 >
-                  <mat-icon class="text-[#D8CEE9] text-base mb-1 group-hover:scale-110 transition-transform">spa</mat-icon>
-                  <div class="text-xs font-bold text-[#5B464B]">Giới thiệu</div>
-                  <div class="text-[10px] text-[#8E7479]">Tác giả Yue Yue</div>
+                  <mat-icon class="text-[#D8CEE9] text-lg group-hover:scale-110 transition-transform shrink-0">spa</mat-icon>
+                  <div>
+                    <div class="text-xs font-bold text-[#5B464B]">Giới thiệu</div>
+                    <div class="text-[10px] text-[#8E7479]">Tác giả Yue Yue</div>
+                  </div>
                 </button>
               </div>
             </div>
-
-          </div>
-
-          <!-- RIGHT TIMELINE: Facebook Pinned Posts & Showcase (7 cols on lg) -->
-          <div class="lg:col-span-7 space-y-6">
-            
-
-            <!-- POST 2: BÀI VIẾT COMMISSION "ÔM LẤY NỖI NHỚ CỦA YUE YUE" -->
-            <article class="p-6 sm:p-7 rounded-3xl bg-[#FFFDFB]/95 border border-[#F0BAC8]/85 vintage-shadow space-y-4">
-              
-              <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-full border-2 border-[#DFA3B5] overflow-hidden shrink-0">
-                  <img
-                    src="/assets/aistudio/3CF79AF5-B830-4C15-AC57-4388C30520D1_dea36311.png"
-                    alt="Avatar Ôm Lấy Nỗi Nhớ"
-                    class="w-full h-full object-cover object-top"
-                    referrerpolicy="no-referrer"
-                  />
-                </div>
-
-                <div>
-                  <div class="flex items-center gap-1.5">
-                    <span class="font-serif-vintage font-bold text-sm text-[#3D2C31]">
-                      Ôm Lấy Nỗi Nhớ
-                    </span>
-                  </div>
-                  <div class="text-[11px] text-[#8E7479] flex items-center gap-1.5">
-                    <span>3 ngày trước</span>
-                    <span>•</span>
-                    <mat-icon class="text-[12px] text-[#A69094]">public</mat-icon>
-                  </div>
-                </div>
-              </div>
-
-              <div class="text-xs sm:text-sm text-[#5B464B] leading-relaxed font-serif space-y-2">
-                <p class="font-bold text-[#A65B6D]">
-                  💌 ÔM LẤY NỖI NHỚ CỦA YUE YUE — PRICE & TOS
-                </p>
-                <p>
-                  Vui lòng đọc kỹ trước khi đặt commission. Đặt đơn / thanh toán = đồng ý với TOS.
-                  Khu vườn hiện nhận 5 gói: <strong>Basic (60k)</strong>, <strong>Standard (80-90k)</strong>, <strong>Advanced (100-140k)</strong>, <strong>Premium (150-200k)</strong>, và <strong>Custom (200k+)</strong>.
-                </p>
-              </div>
-
-              <!-- Quick Tier Preview Cards -->
-              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 pt-1 text-center">
-                <div class="p-2.5 rounded-2xl bg-[#FFF9FA] border border-[#F3D7DF]">
-                  <div class="text-[10px] text-[#8E7479]">Basic</div>
-                  <div class="text-xs font-bold text-[#C98F9E]">60k</div>
-                </div>
-                <div class="p-2.5 rounded-2xl bg-[#FFF9FA] border border-[#F3D7DF]">
-                  <div class="text-[10px] text-[#8E7479]">Standard</div>
-                  <div class="text-xs font-bold text-[#C98F9E]">80 - 90k</div>
-                </div>
-                <div class="p-2.5 rounded-2xl bg-[#FFF9FA] border border-[#F3D7DF]">
-                  <div class="text-[10px] text-[#8E7479]">Advanced</div>
-                  <div class="text-xs font-bold text-[#C98F9E]">100 - 140k</div>
-                </div>
-              </div>
-
-              <div class="pt-3 border-t border-[#F2E5E8] flex items-center justify-between">
-                <button
-                  type="button"
-                  (click)="setTab('commission')"
-                  class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#C98F9E] to-[#A65B6D] text-white text-xs font-semibold transition-all shadow-xs hover:shadow-md flex items-center gap-1.5 cursor-pointer"
-                >
-                  <mat-icon class="text-xs">palette</mat-icon>
-                  <span>Xem chi tiết Bảng Giá & TOS đầy đủ →</span>
-                </button>
-              </div>
-
-            </article>
 
           </div>
 
@@ -453,25 +350,6 @@
           @for (char of charService.characters(); track char.id) {
             <app-character-card [char]="char"></app-character-card>
           }
-        </div>
-
-        <!-- Commission callout at bottom of Characters -->
-        <div class="mt-14 p-8 rounded-3xl bg-[#FFFDF9]/95 border border-[#F0BAC8]/70 text-center max-w-2xl mx-auto vintage-shadow">
-          <mat-icon class="text-3xl text-[#C98F9E] mb-2">auto_awesome</mat-icon>
-          <h3 class="font-serif-vintage text-xl font-bold text-[#5B464B] mb-2">
-            Bạn muốn có một nhân vật viết riêng cho mình?
-          </h3>
-          <p class="text-xs text-[#78666A] mb-4">
-            Yue nhận sáng tác character theo yêu cầu với dịch vụ "Ôm Lấy Nỗi Nhớ Của Yue Yue" từ cốt truyện, NPC đến lệnh bot độc quyền.
-          </p>
-          <button
-            type="button"
-            (click)="setTab('commission')"
-            class="px-6 py-2.5 rounded-full bg-[#C98F9E] hover:bg-[#B77A8A] text-white text-xs font-medium transition-all shadow-xs inline-flex items-center gap-2 cursor-pointer"
-          >
-            <mat-icon class="text-xs">palette</mat-icon>
-            <span>Xem Bảng Giá Commission & TOS</span>
-          </button>
         </div>
 
       </div>
@@ -619,16 +497,7 @@
     }
 
     <!-- ========================================== -->
-    <!-- 4. MỤC RIÊNG: COMMISSION & TOS             -->
-    <!-- ========================================== -->
-    @if (activeTab() === 'commission') {
-      <div class="animate-fadeIn">
-        <app-commission-service></app-commission-service>
-      </div>
-    }
-
-    <!-- ========================================== -->
-    <!-- 5. MỤC RIÊNG: GIỚI THIỆU (ABOUT VIEW)      -->
+    <!-- 4. MỤC RIÊNG: GIỚI THIỆU (ABOUT VIEW)      -->
     <!-- ========================================== -->
     @if (activeTab() === 'about') {
       <div class="animate-fadeIn">
@@ -684,17 +553,6 @@
           [class.hover:text-[#C98F9E]]="activeTab() !== 'tags'"
         >
           Tra cứu Tag
-        </button>
-        <span>•</span>
-        <button
-          type="button"
-          (click)="setTab('commission')"
-          class="transition-colors cursor-pointer"
-          [class.text-[#C98F9E]]="activeTab() === 'commission'"
-          [class.font-bold]="activeTab() === 'commission'"
-          [class.hover:text-[#C98F9E]]="activeTab() !== 'commission'"
-        >
-          Commission (Price & TOS)
         </button>
         <span>•</span>
         <button
