@@ -48,7 +48,9 @@ process.on('uncaughtException', (err) => {
 });
 
 const app = express();
-const angularApp = new AngularNodeAppEngine();
+const angularApp = new AngularNodeAppEngine({
+  allowedHosts: ['localhost', '127.0.0.1', '[::1]', '*.run.app'],
+});
 
 app.use(express.json());
 
