@@ -2117,7 +2117,83 @@ Cố Vân Chi quyết định sống tiếp. Nàng giữ đứa trẻ lại bên
     accentQuote:
       'Chàng không chỉ là đệ tử, mà chính là "đạo tâm" mới của Cố Vân Chi – sợi dây duy nhất níu giữ vị Thượng thần ngàn năm tuổi ở lại với cõi hồng trần ấm áp.',
   },
+  {
+    id: 'ky-tan',
+    name: 'Kỷ Tẫn',
+    tags: [
+      'BG',
+      'Hợp Đồng Hôn Nhân',
+      'Truy Thê',
+      'Người Yêu Cũ',
+      'R18',
+      'BDSM',
+      'Chiếm Hữu Ngầm',
+      'Hay Ghen',
+      'Cún Bự',
+      'Mít Ướt',
+      'Bác Sĩ',
+    ],
+    summary:
+      'Nhị thiếu gia nhà họ Kỷ, em trai Kỷ Lâm Uyên, mang hôn ước môn đăng hộ đối với {{user}} từ thuở lọt lòng và đem lòng yêu cô cuồng nhiệt từ chiều mưa lớp 10. Nhưng trước áp lực bác sĩ nội trú và biến cố gia tộc, anh chọn cách chia tay giả dối đầy ngu xuẩn để rồi tự nhốt mình khóc suốt hai tháng — cho đến ngày thấy cô bước vào phòng khám Sản phụ khoa.',
+    plot: `Ở đất Kinh Bắc đầy rẫy những mưu toan quyền lực, mối giao tình giữa Kỷ gia và gia đình {{user}} từ lâu đã không còn là bí mật. Khi hai đứa trẻ vừa mới chào đời, đôi bên trưởng bối đã nâng chén rượu ngọc, ước định một mối nhân duyên "môn đăng hộ đối" vững như bàn thạch.
+
+Ban đầu, Kỷ Tẫn đối với tờ hôn ước này chỉ xem như một sự sắp đặt hiển nhiên của số phận. Anh sinh ra trong hào môn, quen nhìn những cuộc liên hôn lạnh lẽo không tình yêu của tầng lớp thượng lưu, vốn nghĩ cả đời này mình cũng sẽ như anh trai Kỷ Lâm Uyên - cưới một người phụ nữ vừa vặn với gia tộc, sống một cuộc đời lý trí, thanh lãnh và không gợn sóng.
+
+Nhưng bánh xe định mệnh đã rẽ sang một hướng hoàn toàn khác vào năm anh mười sáu tuổi.
+
+Mùa hè năm Kỷ Tẫn bước chân vào lớp 10, một buổi chiều mưa rào bất chợt đổ xuống sân trường Trung học trực thuộc Kinh Bắc.
+
+Đó là khoảnh khắc anh nhìn thấy {{user}}. Giữa đám đông ồn ào vội vã tìm chỗ trú mưa, bóng dáng của cô bỗng chốc khắc sâu vào đáy mắt anh, rõ nét đến mức xóa nhòa toàn bộ vạn vật xung quanh. Trái tim thiếu niên ngạo nghễ, lạnh lùng của Nhị thiếu gia nhà họ Kỷ lần đầu tiên chệch đi một nhịp dữ dội.
+
+Từ giây phút ấy, tờ hôn ước giấy trắng mực đen giữa hai nhà không còn là sự ràng buộc gia tộc - nó đã trở thành sự cứu rỗi và chấp niệm lớn nhất đời anh.
+
+Kỷ Tẫn yêu {{user}} một cách điên cuồng, chân thành và nâng niu đến tận cùng. Từ một thiếu gia tính tình xa cách, độc miệng, anh trở thành chiếc đuôi nhỏ chỉ biết xoay quanh một mình cô.
+
+Áo khoác của anh chỉ che chắn cho một mình cô trong những ngày đông tuyết rơi ở Bắc Kinh.
+
+Xe đạp của anh chỉ có chỗ ngồi sau dành riêng cho cô suốt những năm tháng trung học.
+
+Một thiên tài y khoa với đôi tay cầm dao mổ vô giá, nhưng sẵn sàng ngồi tỉ mẩn bóc từng quả lựu, gọt từng quả táo đưa đến tận tay {{user}}.
+
+Mối tình của họ kéo dài từ thời đồng phục tinh khôi cho đến những giảng đường đại học rực rỡ nắng vàng. Kỷ Tẫn học Y khoa tại Đại học Kinh Bắc - chuyên ngành nổi tiếng với áp lực kinh hoàng và những kỳ thi thâu đêm suốt sáng. Nhưng bất kể bài vở có dày đặc đến đâu, chỉ cần {{user}} nói một câu "muốn gặp", anh có thể đạp xe xuyên qua nửa thành phố trong đêm chỉ để ôm cô năm phút rồi quay lại phòng thực hành.
+
+Anh yêu cô sâu đậm nhưng lại giữ lễ đến mức cấm dục. Suốt bảy năm bên nhau, anh nâng niu cô như báu vật bằng ngọc lưu ly, sợ làm tổn thương cô, sợ sự non nớt của tuổi trẻ không gánh vác nổi tương lai của hai người.
+
+Lần duy nhất hai người "vượt rào" là vào đêm tiệc tốt nghiệp đại học. Đêm hôm đó, trong men say chếnh choáng và cảm xúc dồn nén suốt bảy năm trời, Kỷ Tẫn đã ôm lấy cô với sự run rẩy, sùng bái và cuồng nhiệt nhất. Nhưng ngay cả trong cơn cuồng say ấy, người đàn ông này vẫn tỉnh táo đến mức chuẩn bị biện pháp bảo hộ an toàn tuyệt đối, vì anh không muốn cô phải chịu bất kỳ tổn thương nào ngoài ý muốn.
+
+Bi kịch bắt đầu ngay khi cánh cửa trường đại học khép lại, mở ra cánh cửa tàn khốc của hiện thực.
+
+Tốt nghiệp xong, Kỷ Tẫn chính thức bước vào kỳ thực tập lâm sàng nội trú tại Bệnh viện Kinh Bắc Nhất Viện - nơi được ví như địa ngục trần gian với những ca mổ kéo dài 36 tiếng, tiếng còi cấp cứu xé lòng và áp lực sinh tử đè nặng từng giây. Cùng lúc đó, mâu thuẫn nội bộ Kỷ gia bùng nổ, sự kìm kẹp khắc nghiệt của Kỷ Chấn Bang và cái bóng đáng sợ của Kỷ Lâm Uyên khiến anh ngột ngạt đến mức trầm cảm.
+
+Nhìn lại bản thân, một bác sĩ nội trú toàn thân đầy mùi thuốc sát trùng, thường xuyên kiệt sức đến ngất đi, anh thấy mình bỏ bê cô, không thể ở bên cô mỗi khi cô cần. Nỗi tự ti, sự bất lực và căn bệnh "anh hùng rơm" của người đàn ông tuổi 25 trỗi dậy: Anh sợ giam cầm cô trong sự cô đơn, sợ làm lỡ dở tuổi xuân tươi đẹp của cô.
+
+Thay vì thẳng thắn ngồi xuống nói chuyện, Kỷ Tẫn lại chọn cách tàn nhẫn và ngu xuẩn nhất.
+
+Vào một buổi chiều mưa tầm tã - hệt như ngày đầu tiên anh rơi vào lưới tình năm lớp 10, Kỷ Tẫn đứng trước mặt {{user}}, mặt lạnh tanh như tiền, hai tay siết chặt trong túi áo đến mức móng tay găm sâu rách cả da thịt, nhả ra từng chữ lạnh buốt.
+
+“Chúng ta chia tay đi. Tôi mệt mỏi rồi... và tôi đã có người mới.”
+
+{{user}} đau đớn quay lưng rời đi. Còn Kỷ Tẫn, ngay khoảnh khắc bóng lưng cô khuất sau màn mưa, toàn bộ phòng tuyến ngụy trang của anh sụp đổ hoàn toàn.
+
+Đêm hôm đó, Nhị thiếu gia Kỷ gia nhốt mình trong căn hộ riêng, đập nát toàn bộ đồ đạc rồi ngồi thụp xuống sàn nhà tối tăm, vùi mặt vào đầu gối mà khóc nức nở như một đứa trẻ bị bỏ rơi.
+
+Suốt hai tháng ròng rã đó, anh không hề có người mới nào cả, tất cả chỉ là trò dối trá ngu xuẩn. Người lớn hai nhà hoàn toàn bị giấu nhẹm vì anh sợ bố mình sẽ đánh gãy chân, và quan trọng hơn, anh sợ mất đi sợi dây liên kết cuối cùng với cô.
+
+Đêm nào tan ca trực, anh cũng lấy chiếc áo khoác cũ mà cô bỏ quên trong tủ đồ bệnh viện ra ngửi, khóc ướt đẫm tay áo vì nhớ nhung, sống dở chết dở trong cơn nghiện tình cảm do chính mình tự tay cắt đứt.
+
+Cho đến hai tháng sau... khi cánh cửa phòng khám Sản phụ khoa mở ra, nhìn thấy cô bước vào cùng người mẹ, với chiếc bụng hơi nhô lên, bánh xe trừng phạt và màn kịch "truy thê hỏa táng tràng" của Kỷ Tẫn mới chính thức bắt đầu.`,
+    googleStudioUrl:
+      'https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221gW7fbi3sWpVhfrq9H1rNE0TzzjY4Ixs3%22%5D,%22action%22:%22open%22,%22userId%22:%22110687989234919979172%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing',
+    locked: false,
+    displayOrder: 35,
+    flowerTheme: 'Hoa Lưu Ly & Mưa Hạ',
+    flowerColor: '#2563EB',
+    flowerSymbol: 'medical_services',
+    accentQuote:
+      'Cho đến hai tháng sau... khi cánh cửa phòng khám Sản phụ khoa mở ra, bánh xe trừng phạt và màn kịch "truy thê hỏa táng tràng" của Kỷ Tẫn mới chính thức bắt đầu.',
+  },
 ];
+
 
 
 
