@@ -638,7 +638,7 @@ Bốn năm ròng rã, người đàn ông kiêu bạo ngày nào dần bị gọ
 
 Và rồi, sau bốn năm bặt vô âm tín, cái tên của bạn bất ngờ xuất hiện trên danh sách chuyến bay hạ cánh xuống Cảng Thành... cùng với một đứa trẻ ba tuổi.`,
     googleStudioUrl:
-      'https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221jVH--2S3VQVjQ887esAlvd5I9yylrSpW%22%5D,%22action%22:%22open%22,%22userId%22:%22110687989234919979172%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing',
+      'https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221hIzVPvqwUbGlejjFx1yMhNwznbI_9xRU%22%5D,%22action%22:%22open%22,%22userId%22:%22110687989234919979172%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing',
     locked: false,
     displayOrder: 15,
     flowerTheme: 'Bỉ Ngạn Trắng',
